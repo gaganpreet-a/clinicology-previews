@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clinicology</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Clinicology helps healthcare clinics across Ontario run more efficiently with practice audits and ongoing practice management support.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..600;1,8..60,300..600&display=swap">
+<style>
+:root{--dark:#3f2c1e;--rust:#96482f;--rust2:#7d3a25;--cream:#f6ece2;--page:#fdf8f2;--sage:#d5d3bb;--olive:#686b43;--ink:#2e211a;--line:#dcc8b6}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:96px}
+body{margin:0;background:var(--page);color:var(--ink);color-scheme:light;font:17px/1.6 Figtree,"DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:400;line-height:1.1;margin:0 0 .5em;text-wrap:balance;letter-spacing:-.01em}
+h1{font-size:clamp(40px,5vw,62px)}h2{font-size:clamp(31px,3.6vw,44px)}h3{font-size:24px;font-weight:600;line-height:1.2}
+em{color:var(--rust)}p{margin:0 0 1em;max-width:66ch}a{color:var(--rust)}ul{margin:0;padding:0;list-style:none}
+.w{max-width:1240px;margin:auto;padding-inline:clamp(18px,4vw,48px)}.band{padding-block:clamp(52px,7vw,92px)}.cream{background:var(--cream)}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:10px 28px;border:0;border-radius:99px;background:var(--rust);color:#fff;font:500 17px/1.2 Figtree,"DM Sans",sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--rust2)}.btn.lt{background:var(--cream);color:var(--rust2)}.btn.lt:hover{background:#fff}.btn.ol{background:none;color:var(--rust);box-shadow:inset 0 0 0 1.5px var(--rust)}
+:focus-visible{outline:3px solid #c98a55;outline-offset:3px}
+svg.i{width:48px;height:48px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.ck li{position:relative;padding:5px 0 5px 30px}.ck li::before{content:"";position:absolute;left:4px;top:12px;width:13px;height:6px;border:solid var(--olive);border-width:0 0 2px 2px;transform:rotate(-48deg)}
+.tba{color:#6d5546;border-bottom:1.5px dashed #b58d74}.note{font-size:15px;color:#6d5546}
+[data-page][hidden]{display:none}[tabindex="-1"]:focus{outline:0}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="lotus" viewBox="0 0 48 44"><path d="M24 3c-6 7-9 14-9 21s4 13 9 17c5-4 9-10 9-17S30 10 24 3Z"/><path d="M16 17c-3-2-6-4-9-5 0 13 5 23 17 29 12-6 17-16 17-29-3 1-6 3-9 5"/><path d="M8 24c-2-.6-4-1-6-1 3 10 10 17 22 18 12-1 19-8 22-18-2 0-4 .4-6 1"/></symbol>
+<symbol id="target" viewBox="0 0 48 48"><circle cx="21" cy="27" r="17"/><circle cx="21" cy="27" r="10"/><circle cx="21" cy="27" r="3"/><path d="m21 27 18-18M35 13V6l6-4v6h6l-4 6h-8"/></symbol>
+<symbol id="eye" viewBox="0 0 48 48"><circle cx="12" cy="33" r="9"/><circle cx="36" cy="33" r="9"/><path d="M3 32 9 12h8l3 19M45 32l-6-20h-8l-3 19M20 22h8M21 32h6M10 12V8h6v4M32 12V8h6v4"/></symbol>
+<symbol id="gem" viewBox="0 0 48 48"><path d="M12 8h24l9 12-21 22L3 20 12 8ZM3 20h42M12 8l5 12 7 22 7-22 5-12M17 20l7-12 7 12"/></symbol>
+<symbol id="clip" viewBox="0 0 48 48"><path d="M16 9H9v34h30V9h-7M17 5h14v8H17zM15 21l2 2 4-4M15 31l2 2 4-4M26 22h8M26 32h8"/></symbol>
+<symbol id="layers" viewBox="0 0 48 48"><path d="m24 6 20 10-20 10L4 16 24 6ZM4 24l20 10 20-10M4 32l20 10 20-10"/></symbol>
+<symbol id="team" viewBox="0 0 48 48"><circle cx="24" cy="15" r="7"/><path d="M11 41c0-10 5-15 13-15s13 5 13 15ZM12 22a5.500 5.500 0 1 1 2-10M36 22a5.500 5.500 0 1 0-2-10M8 37H2c0-7 3-11 9-11M40 37h6c0-7-3-11-9-11"/></symbol>
+<symbol id="lens" viewBox="0 0 48 48"><circle cx="20" cy="20" r="14"/><path d="m30 30 13 13M12 20a8 8 0 0 1 8-8"/></symbol>
+<symbol id="gear" viewBox="0 0 48 48"><circle cx="24" cy="24" r="7"/><path d="M20.1 9.5L20.5 4.3L27.5 4.3L27.9 9.5L31.5 11.0L35.5 7.6L40.4 12.5L37.0 16.5L38.5 20.1L43.7 20.5L43.7 27.5L38.5 27.9L37.0 31.5L40.4 35.5L35.5 40.4L31.5 37.0L27.9 38.5L27.5 43.7L20.5 43.7L20.1 38.5L16.5 37.0L12.5 40.4L7.6 35.5L11.0 31.5L9.5 27.9L4.3 27.5L4.3 20.5L9.5 20.1L11.0 16.5L7.6 12.5L12.5 7.6L16.5 11.0Z"/></symbol>
+<symbol id="bars" viewBox="0 0 48 48"><path d="M5 43h38M8 43V33h6v10M18 43V28h6v15M28 43V22h6v21M38 43V16h5v27M6 24 20 14l6 4L41 5M33 5h8v8"/></symbol>
+</defs></svg>
+
+<style>
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:30;background:#fff;padding:10px}
+header{position:sticky;top:0;z-index:20;background:var(--dark);color:var(--cream)}
+header .w{display:flex;align-items:center;gap:28px;min-height:80px}
+.logo{display:flex;align-items:center;gap:12px;color:inherit;text-decoration:none;margin-right:auto}.logo svg{width:46px;height:42px;color:#e2bfa3}
+.logo b{display:block;font:400 31px/1 "Source Serif 4",Georgia,serif}.logo small{display:block;font-size:13px;line-height:1.3;margin-top:4px;color:#dcc4b1}
+nav{display:flex;align-items:center;gap:26px}nav a,nav button.dd{color:inherit;text-decoration:none;background:none;border:0;font:inherit;font-size:16px;cursor:pointer;padding:10px 0;border-bottom:2px solid transparent}
+nav a:hover,nav button.dd:hover,nav [aria-current]{border-color:#cf7d5f}.sub{position:relative}.dd::after{content:"";display:inline-block;width:7px;height:7px;border:solid;border-width:0 1.500px 1.500px 0;transform:rotate(45deg);margin:0 2px 3px 9px}
+.sub div{position:absolute;top:calc(100% + 14px);left:-20px;width:290px;background:var(--page);color:var(--ink);border-radius:10px;padding:10px;box-shadow:0 14px 40px #2a190f40;display:none}.sub.open div{display:grid}
+.sub div a{padding:10px 12px;border:0;border-radius:6px}.sub div a:hover{background:var(--cream)}
+nav a.btn{color:#fff;padding:10px 26px;border:0}#burger{display:none}
+@media(max-width:960px){#burger{display:block;background:none;border:1.500px solid #a98c78;border-radius:99px;color:inherit;font:inherit;font-size:16px;min-height:44px;padding:0 20px;cursor:pointer}
+nav{display:none;position:absolute;inset:100% 0 auto;background:var(--dark);padding:8px 24px 26px;flex-direction:column;align-items:stretch;gap:0;max-height:calc(100vh - 80px);overflow:auto}nav.open{display:flex}nav a,nav button.dd{padding:13px 0;text-align:left;width:100%}nav a:hover,nav button.dd:hover{border-color:transparent}.sub div{position:static;width:auto;box-shadow:none;background:none;color:inherit;padding:0 0 0 16px}.sub div a:hover{background:none}nav a.btn{justify-content:center;margin-top:14px}}
+@media(max-width:420px){.logo b{font-size:26px}.logo svg{width:38px}.logo small{display:none}}
+</style>
+<a class="skip" href="#main" id="skip">Skip to content</a>
+<header><div class="w">
+<a class="logo" href="#home" aria-label="Clinicology home"><svg class="i"><use href="#lotus"/></svg><span><b>Clinicology</b><small>Clinic consulting &amp; practice management</small></span></a>
+<button id="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="#home">Home</a><a href="#about">About</a>
+<div class="sub" id="sub"><button class="dd" aria-expanded="false" id="dd">Services</button><div><a href="#services">All services</a><a href="#audit">Practice Performance Audit</a><a href="#foundational">Management – Foundational</a><a href="#intensive">Management – Intensive</a><a href="#compare">Compare services</a></div></div>
+<a href="#approach">Our Approach</a><a href="#contact" class="nc">Contact</a><a class="btn" href="#contact">Inquire Now</a></nav>
+</div></header>
+<main id="main" tabindex="-1">
+
+<div data-page="home">
+<style>
+.hero{position:relative;background:linear-gradient(100deg,#f9f1e8,#f3e4d6);overflow:hidden}.hero .w{display:grid;align-content:center;min-height:clamp(440px,37vw,600px);padding-block:48px}
+.hero .t{width:44%;position:relative;z-index:1}.hero .k{letter-spacing:.14em;text-transform:uppercase;font-size:14px;line-height:1.7;padding-bottom:18px;margin-bottom:24px;position:relative}.hero .k::after{content:"";position:absolute;left:0;bottom:0;width:54px;border-top:1.5px solid var(--rust)}
+.hero p{max-width:36ch;font-size:18px}.hero h1 em{display:block}.pic{position:absolute;right:0;top:0;bottom:0;width:min(57vw,1150px);clip-path:ellipse(100% 130% at 100% 100%);background:url(hero.jpg) right center/100% 100%}
+.arc{position:absolute;right:0;top:0;bottom:0;width:min(62vw,1250px);clip-path:ellipse(100% 130% at 100% 100%);background:#ead3c0}
+.mvv{display:grid;grid-template-columns:1fr 1fr 1.1fr}.mvv>div{display:flex;gap:20px;padding:4px 32px}.mvv>div+div{border-left:1px solid var(--line)}.mvv>div:first-child{padding-left:0}.mvv>div:last-child{padding-right:0}.mvv svg{color:var(--olive)}.mvv h2{font-size:29px}.mvv p,.mvv li{font-size:16px;margin:0}
+.hd{text-align:center;margin-bottom:40px}.hd p{margin-inline:auto;max-width:58ch}
+.sv{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.sv article{background:var(--cream);border-radius:14px;padding:30px;display:flex;flex-direction:column;align-items:flex-start}.sv .ic,.det .ic{width:66px;height:66px;border-radius:50%;background:var(--sage);display:grid;place-items:center;margin-bottom:18px}.ic svg{width:36px!important;height:36px!important}
+.sv ul{margin:4px 0 26px;font-size:16px}.sv .go{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center}.sv p{font-size:16.500px}
+.sv .top{background:var(--rust);color:#fff;position:relative}.top .ic{background:#b0684f}.top .ck li::before{border-color:#f3d6c5}.top .go a:not(.btn){color:#fff}.tag{position:absolute;right:24px;top:28px;background:var(--cream);color:var(--rust2);border-radius:99px;padding:6px 16px;font-size:14px;font-weight:600}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s}.steps li{padding:0 26px;text-align:center;position:relative}.steps li+li::before{content:"";position:absolute;left:-7px;top:18px;width:12px;height:12px;border:solid var(--rust);border-width:1.5px 1.5px 0 0;transform:rotate(45deg)}.steps svg{color:var(--rust)}.steps h3{font-size:21px;margin:10px 0 6px}.steps p{font-size:16px;margin:0 auto;max-width:26ch}
+.pick{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(28px,5vw,72px);align-items:start}.opts{display:grid;gap:10px;border:0;padding:0;margin:22px 0 0}.opts label{display:flex;gap:14px;align-items:center;min-height:54px;padding:10px 20px;border:1.5px solid var(--line);border-radius:12px;cursor:pointer;background:var(--page)}.opts label:has(:checked){border-color:var(--rust);background:#fff}.opts input{accent-color:var(--rust);width:19px;height:19px;flex:none}
+#res{background:var(--dark);color:var(--cream);border-radius:14px;padding:clamp(26px,4vw,44px);min-height:100%}#res h3{font-size:30px;font-weight:400}#res a:not(.btn){color:#f0cdb8}
+.why{display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px}.why div{border-top:1px solid var(--line);padding:24px 0}.why p{margin:0}.why h3{margin-bottom:8px}
+.facts{background:var(--sage)}.facts .w{display:grid;grid-template-columns:repeat(3,1fr);padding-block:40px;gap:28px}.facts b{display:block;font:400 clamp(34px,4vw,50px)/1.1 "Source Serif 4",Georgia,serif}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,90px);align-items:center}.seal{background:var(--rust);border-radius:50% 50% 14px 14px/64% 64% 14px 14px;display:grid;place-items:center;aspect-ratio:1.15;max-width:480px;width:100%;margin:auto;color:#f3d6c5}.seal svg{width:52%;height:auto;aspect-ratio:48/44;stroke-width:.55}
+@media(max-width:960px){.hero .t{width:auto}.hero .w{min-height:0;padding-block:44px 32px}.pic,.arc{position:relative;width:100%;aspect-ratio:554/357;display:block}.arc{display:none}.mvv,.sv,.pick,.two{grid-template-columns:1fr}.mvv>div,.mvv>div:first-child{padding:24px 0}.mvv>div+div{border-left:0;border-top:1px solid var(--line)}.steps{grid-template-columns:1fr 1fr;gap:36px 0}.steps li:nth-child(3)::before{display:none}.sv{gap:18px}}
+@media(max-width:600px){.why,.facts .w,.steps{grid-template-columns:1fr}.steps li+li::before{display:none}.tag{position:static;margin-bottom:14px}.why div{padding:18px 0}}
+</style>
+<section class="hero"><div class="arc"></div><div class="w"><div class="t"><p class="k">Healthcare clinic consulting &amp; practice management</p><h1>Optimize. Support. <em>Grow.</em></h1><p>Operational expertise, practical solutions and hands-on support to help your clinic run more efficiently, care for more patients and achieve sustainable growth.</p><a class="btn" href="#contact">Inquire Now</a></div></div><div class="pic" role="img" aria-label="Bright clinic reception with a marble desk, wood panelling and plants"></div></section>
+<section class="cream band" style="padding-block:44px"><div class="w mvv">
+<div><svg class="i"><use href="#target"/></svg><div><h2>Our <em>Mission</em></h2><p>To empower healthcare clinics with the strategies, systems and support they need to operate efficiently, provide exceptional patient care and thrive long-term.</p></div></div>
+<div><svg class="i"><use href="#eye"/></svg><div><h2>Our <em>Vision</em></h2><p>To be a trusted partner in healthcare practice optimization, helping clinics across Ontario build stronger, more efficient and patient-centered practices.</p></div></div>
+<div><svg class="i"><use href="#gem"/></svg><div><h2>Our <em>Values</em></h2><ul class="ck"><li>Integrity &amp; Confidentiality</li><li>Operational Excellence</li><li>Collaborative Partnership</li><li>Practical, Results-Driven Solutions</li><li>A Commitment to Better Patient Care</li></ul></div></div></div></section>
+<section class="band"><div class="w"><div class="hd"><h2>Comprehensive Support for Modern Clinics</h2><p>From in-depth practice audits to ongoing management support, Clinicology offers flexible service options tailored to your clinic’s unique needs and goals.</p></div><div class="sv" id="cards"></div></div></section>
+<section class="cream band"><div class="w pick"><div><h2>Not sure where to start?</h2><p>Choose what sounds most like your clinic today.</p><fieldset class="opts" id="opts"><legend class="skip">Your clinic’s situation</legend>
+<label><input type="radio" name="sit" value="0" checked>We know something isn’t working, but not what</label><label><input type="radio" name="sit" value="1">We need steady support and better systems</label><label><input type="radio" name="sit" value="2">We need hands-on help running the practice</label></fieldset></div><div id="res" aria-live="polite"></div></div></section>
+<section class="band"><div class="w"><h2 style="margin-bottom:.8em">Why clinics choose Clinicology</h2><div class="why"><div><h3>Practical solutions</h3><p>Recommendations your team can put to work, in order of priority.</p></div><div><h3>Hands-on support</h3><p>We help carry the changes through, remotely or on site depending on your service.</p></div><div><h3>Built around your clinic</h3><p>Support is shaped by your operations, your team and your goals.</p></div><div><h3>Confidential by default</h3><p>Integrity and confidentiality guide how we handle your clinic’s information.</p></div></div></div></section>
+<section class="facts"><div class="w"><div><b>3 services</b>From a one-time audit to intensive support</div><div><b>4 steps</b>Assess, plan, implement, optimize</div><div><b>Ontario</b>Supporting clinics across the province</div></div></section>
+<section class="cream band"><div class="w"><div class="hd"><h2>Our <em>Approach</em></h2></div><ol class="steps" style="margin:0;padding:0;list-style:none" id="steps"></ol><p style="text-align:center;margin:36px auto 0"><a href="#approach">See how we work</a></p></div></section>
+<section class="band"><div class="w two"><div class="seal"><svg class="i"><use href="#lotus"/></svg></div><div><h2>A partner in running your practice</h2><p>Clinics do their best work when the operations behind them run smoothly. Clinicology works alongside owners and teams to improve workflows, billing, staffing and day-to-day systems, so more time goes to patients.</p><a class="btn ol" href="#about">About Clinicology</a></div></div></section>
+</div>
+
+<div data-page="about" hidden>
+<style>.ph{background:linear-gradient(100deg,#f9f1e8,#f0dccb);position:relative;overflow:hidden}.ph .w{padding-block:clamp(48px,7vw,88px)}.ph p{font-size:19px;max-width:54ch;margin:0}.ph>svg{position:absolute;right:4%;bottom:-70px;width:340px;height:312px;color:#cf9c82;stroke-width:.4}@media(max-width:800px){.ph>svg{display:none}}
+.tm{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.tm div{text-align:center}.tm .f{background:var(--sage);border-radius:50% 50% 12px 12px/60% 60% 12px 12px;aspect-ratio:1;display:grid;place-items:center;color:var(--olive);margin-bottom:16px}.tm .f svg{width:34%;height:34%}@media(max-width:600px){.tm{grid-template-columns:1fr;max-width:300px;margin:auto}}</style>
+<section class="ph"><svg class="i"><use href="#lotus"/></svg><div class="w"><h1>About Clinicology</h1><p>We help healthcare clinics operate efficiently, so their teams can focus on patient care.</p></div></section>
+<section class="band"><div class="w two" style="align-items:start"><div><h2>Our story</h2><p>Running a clinic means running a business as well as caring for patients. Scheduling, billing, staffing and policies all compete for the same hours.</p><p>Clinicology brings operational expertise to that side of the practice. We look at how a clinic really works, set out what to improve, and stay to help put it in place.</p><p class="note"><span class="tba">Founder’s story and background to be added.</span></p></div><div><h2>Mission and vision</h2><p>To empower healthcare clinics with the strategies, systems and support they need to operate efficiently, provide exceptional patient care and thrive long-term.</p><p>To be a trusted partner in healthcare practice optimization, helping clinics across Ontario build stronger, more efficient and patient-centered practices.</p></div></div></section>
+<section class="cream band"><div class="w"><h2 style="margin-bottom:.8em">What makes us different</h2><div class="why"><div><h3>We stay for the work</h3><p>A plan only matters once it is in place. Our management services support your team through implementation.</p></div><div><h3>We look at the whole practice</h3><p>Patient flow, billing, staffing and policies affect each other, so we review them together.</p></div><div><h3>We work as partners</h3><p>Your team knows your patients best. We build changes with them.</p></div><div><h3>We keep checking</h3><p>Regular reviews show what is working and what needs adjusting.</p></div></div></div></section>
+<section class="band"><div class="w"><div class="hd"><h2>Meet the team</h2></div><div class="tm" id="tm"></div></div></section>
+</div>
+
+<div data-page="services" hidden>
+<style>.det{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,90px)}.det h2{margin-bottom:.4em}.det h3{font-size:21px;margin:0 0 10px}.det h3:not(:first-child){margin-top:28px}.det .btn{margin-top:12px}.jump{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}.jump a{background:var(--page);border-radius:99px;padding:10px 20px;text-decoration:none}.dk{background:var(--rust);color:#fff}.dk .ck li::before{border-color:#f3d6c5}.dk .ic{background:#b0684f}@media(max-width:800px){.det{grid-template-columns:1fr}}</style>
+<section class="ph"><svg class="i"><use href="#lotus"/></svg><div class="w"><h1>Our services</h1><p>Start with a clear picture of your clinic, or bring us in for ongoing management support.</p><div class="jump"><a href="#audit">Practice audit</a><a href="#foundational">Foundational</a><a href="#intensive">Intensive</a><a href="#compare">Compare all three</a></div></div></section>
+<div id="dets"></div>
+</div>
+
+<div data-page="compare" hidden>
+<style>.cmp{width:100%;border-collapse:collapse;font-size:16px;table-layout:fixed}.cmp th,.cmp td{text-align:left;vertical-align:top;padding:18px 20px;border-bottom:1px solid var(--line)}.cmp thead th{font:600 21px/1.25 "Source Serif 4",Georgia,serif;vertical-align:bottom}.cmp tbody th{font-weight:600;width:17%;padding-left:0}.cmp thead th:first-child{width:17%}.cmp td:last-child,.cmp thead th:last-child{background:var(--rust);color:#fff;border-color:#b0684f}.cmp thead th:last-child{border-radius:14px 14px 0 0}.cmp tr:last-child>*{border-bottom:0}.cmp tr:last-child td:last-child{border-radius:0 0 14px 14px}
+@media(max-width:760px){.cmp,.cmp tbody,.cmp tr,.cmp td,.cmp tbody th{display:block;width:auto}.cmp thead{display:none}.cmp tr{padding:18px 0;border-bottom:1px solid var(--line)}.cmp tbody th{font:600 22px/1.2 "Source Serif 4",Georgia,serif;border:0;padding:0 0 8px}.cmp td,.cmp td:last-child{border:0;padding:10px 14px;border-radius:8px!important}.cmp td::before{content:attr(data-l);display:block;font-weight:600;font-size:14px}}</style>
+<section class="ph"><svg class="i"><use href="#lotus"/></svg><div class="w"><h1>Compare services</h1><p>What each service includes, side by side. Every clinic is different, so we confirm scope and fees with you after a first conversation.</p></div></section>
+<section class="band"><div class="w"><table class="cmp"><thead><tr><th><span class="skip">What’s included</span></th><th>Practice Performance Audit</th><th>Practice Management – Foundational</th><th>Practice Management – Intensive</th></tr></thead><tbody id="cmp"></tbody></table></div></section>
+</div>
+
+<div data-page="approach" hidden>
+<style>.ap>li{display:grid;grid-template-columns:80px 1fr 1.2fr;gap:24px clamp(24px,5vw,64px);padding:40px 0;border-top:1px solid var(--line)}.ap>li:first-child{border:0;padding-top:0}.ap>li:last-child{padding-bottom:0}.ap svg.i{width:64px;height:64px;color:var(--rust);stroke-width:1.1}.ap h2{margin:0 0 8px}@media(max-width:800px){.ap>li{grid-template-columns:1fr;gap:12px}}</style>
+<section class="ph"><svg class="i"><use href="#lotus"/></svg><div class="w"><h1>Our approach</h1><p>Four steps, from understanding how your clinic runs today to keeping it running well.</p></div></section>
+<section class="band"><ol class="w ap" id="ap" style="margin-block:0;list-style:none"></ol></section>
+</div>
+
+<div data-page="contact" hidden>
+<style>.ct{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(32px,6vw,88px);align-items:start}form{display:grid;grid-template-columns:1fr 1fr;gap:20px}form>div{display:grid;gap:6px;align-content:start}form .f2{grid-column:1/-1}label{font-weight:500}form :is(input,select,textarea){font:inherit;color:inherit;width:100%;min-height:50px;padding:11px 14px;border:1.5px solid #b69a86;border-radius:10px;background:#fff}form textarea{min-height:150px;resize:vertical}form [aria-invalid=true]{border-color:#a3201a}.er{color:#a3201a;font-size:15px}.er:empty{display:none}.info dt{font-weight:600;margin-top:18px}.info dt:first-child{margin-top:0}.info dd{margin:2px 0 0}.map{height:240px;border-radius:14px;background:var(--sage);margin-top:28px;display:grid;place-items:center;text-align:center;padding:20px;overflow:hidden;position:relative}.map svg{position:absolute;inset:0;width:100%;height:100%;stroke:#efeddb;fill:none}.map span{position:relative;background:var(--page);padding:10px 18px;border-radius:10px;border:0}@media(max-width:800px){.ct{grid-template-columns:1fr}}@media(max-width:520px){form{grid-template-columns:1fr}}</style>
+<section class="ph"><svg class="i"><use href="#lotus"/></svg><div class="w"><h1>Contact us</h1><p>Tell us about your clinic and what you’d like to improve.</p></div></section>
+<section class="band"><div class="w ct"><form id="form" novalidate>
+<div class="f2"><label for="full-name">Full name</label><input id="full-name" autocomplete="name" required aria-describedby="e1"><span class="er" id="e1"></span></div>
+<div><label for="email">Email address</label><input id="email" type="email" autocomplete="email" required aria-describedby="e2"><span class="er" id="e2"></span></div>
+<div><label for="phone">Phone number (optional)</label><input id="phone" type="tel" autocomplete="tel"></div>
+<div class="f2"><label for="reason">Reason for contact</label><select id="reason" required aria-describedby="e3"><option value="">Choose one</option><option>Practice Performance Audit</option><option>Practice Management – Foundational</option><option>Practice Management – Intensive</option><option>Not sure which service fits</option><option>Something else</option></select><span class="er" id="e3"></span></div>
+<div class="f2"><label for="message">Message</label><textarea id="message" required aria-describedby="e4 e5"></textarea><span class="er" id="e4"></span><span class="note" id="e5">Please don’t include patient names or health information.</span></div>
+<div class="f2"><button class="btn" style="justify-self:start">Send inquiry</button></div></form>
+<div><dl class="info" style="margin:0"><dt>Phone</dt><dd><span class="tba">To be added</span></dd><dt>Email</dt><dd><span class="tba">To be added</span></dd><dt>Office</dt><dd><span class="tba">Address to be added</span></dd><dt>Business hours</dt><dd><span class="tba">To be added</span></dd></dl><div class="map"><svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path stroke-width="9" d="M-10 70 410 40M-10 170 410 200M90-10l30 260M290-10l-20 260"/><path stroke-width="4" d="M-10 120 410 118M190-10l5 260M30-10l15 260M350-10l-5 260"/></svg><span>Google Map goes here once the address is confirmed</span></div></div></div></section>
+</div>
+
+<div data-page="thank-you" hidden><section class="band"><div class="w" style="text-align:center;padding-block:60px"><svg class="i" style="width:110px;height:100px;color:var(--rust);stroke-width:.9"><use href="#lotus"/></svg><h1 style="margin-top:20px">Thank you</h1><p style="margin-inline:auto">Your inquiry has been received. We’ll be in touch about your clinic.</p><p class="note" style="margin-inline:auto">Website preview: the form isn’t connected to an inbox yet, so nothing was sent.</p><a class="btn" href="#home">Back to home</a></div></section></div>
+
+<div data-page="privacy" hidden>
+<style>.lg{max-width:820px}.lg h2{font-size:26px;margin-top:1.5em}.lg .note{background:var(--cream);padding:16px 20px;border-radius:10px;max-width:none}</style>
+<section class="band"><div class="w lg"><h1>Privacy Policy</h1><p class="note">Draft for review by Clinicology’s lawyer before launch. Effective date to be added.</p>
+<h2>What we collect</h2><p>When you use our contact form, we collect your name, email address, phone number if you give it, your reason for contact and your message. With your consent, we also use analytics cookies to see how the website is used.</p>
+<h2>How we use it</h2><p>We use contact form details to answer your inquiry and discuss our services. We use analytics to improve the website. We do not sell your personal information.</p>
+<h2>Patient information</h2><p>This website is not meant for patient information. Please do not send patient names or health details through the contact form.</p>
+<h2>Who can see it</h2><p>Your information is available to the Clinicology team and to providers who host our website, email and analytics. Some providers may store data outside Canada, where local laws apply. We may also disclose information where the law requires it.</p>
+<h2>Cookies</h2><p>Analytics cookies are used only if you accept them. You can change your choice at any time using “Cookie settings” at the bottom of the page.</p>
+<h2>How long we keep it</h2><p>We keep inquiries only as long as needed to respond, provide services or meet legal obligations.</p>
+<h2>Your choices</h2><p>You can ask to see, correct or delete your personal information, or withdraw your consent, by contacting us. If a concern isn’t resolved, you can contact the Office of the Privacy Commissioner of Canada.</p>
+<h2>Contact</h2><p><span class="tba">Privacy contact name and email to be added.</span></p></div></section></div>
+
+<div data-page="terms" hidden><section class="band"><div class="w lg"><h1>Terms of Use</h1><p class="note">Draft for review by Clinicology’s lawyer before launch. Effective date to be added.</p>
+<h2>Using this website</h2><p>By using this website you agree to these terms. If you do not agree, please do not use it.</p>
+<h2>General information only</h2><p>The content here describes our services. It is not medical, legal, financial or other professional advice, and it does not create a client relationship. Services are provided only under a signed agreement.</p>
+<h2>Not for medical emergencies</h2><p>Clinicology does not provide patient care. In an emergency, call 911.</p>
+<h2>Content</h2><p>The text, design and logo on this website belong to Clinicology or are used with permission. Please ask before reusing them.</p>
+<h2>Links</h2><p>We may link to other websites. We are not responsible for their content or practices.</p>
+<h2>Liability</h2><p>We work to keep this website accurate and available, but provide it as is. To the extent the law allows, we are not liable for losses from using it.</p>
+<h2>Governing law</h2><p>These terms are governed by the laws of Ontario and the federal laws of Canada that apply there.</p>
+<h2>Changes</h2><p>We may update these terms. The current version is always on this page.</p></div></section></div>
+</main>
+
+<style>.cta{background:linear-gradient(100deg,#5b4032,#3f2c1e);color:var(--cream);position:relative;overflow:hidden}.cta .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;padding-block:56px;position:relative}.cta h2{font-style:italic;margin-bottom:.25em}.cta p{margin:0;font-size:18px}.cta>svg{position:absolute;right:15%;bottom:-110px;width:300px;height:275px;color:#80604c;stroke-width:.35}
+footer{background:#2f2016;color:#e6d3c4;font-size:16px}footer .w{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:36px;padding-block:52px 28px}footer a,footer button{color:inherit;text-decoration:none;display:block;padding:6px 0;background:none;border:0;font:inherit;cursor:pointer;text-align:left}footer a:hover,footer button:hover{text-decoration:underline}footer h3{font-size:19px;font-weight:400;color:#fff;margin-bottom:8px}footer .tba{color:#d9bda9}footer .end{grid-column:1/-1;border-top:1px solid #5b4332;padding-top:20px;font-size:15px}
+#ck{position:fixed;z-index:15;left:16px;bottom:16px;width:min(430px,calc(100% - 32px));background:#fff;border-radius:14px;padding:22px;box-shadow:0 12px 44px #2a190f4d;font-size:16px}#ck[hidden]{display:none}#ck div{display:flex;gap:10px}#ck .btn{min-height:44px;padding:8px 22px;font-size:16px}
+@media(max-width:1000px){.cta>svg{display:none}}
+@media(max-width:800px){footer .w{grid-template-columns:1fr 1fr}}@media(max-width:460px){footer .w{grid-template-columns:1fr}}</style>
+<section class="cta" id="cta"><svg class="i"><use href="#lotus"/></svg><div class="w"><div><h2>Ready to Strengthen Your Practice?</h2><p>Let’s explore how Clinicology can support your clinic’s goals.</p></div><a class="btn" href="#contact">Inquire Now</a></div></section>
+<footer><div class="w"><div><a class="logo" href="#home"><svg class="i"><use href="#lotus"/></svg><b>Clinicology</b></a><p style="max-width:32ch;margin-top:12px">Healthcare clinic consulting and practice management in Ontario.</p></div>
+<div><h3>Website</h3><a href="#about">About</a><a href="#services">Services</a><a href="#compare">Compare services</a><a href="#approach">Our Approach</a></div><div><h3>Legal</h3><a href="#privacy">Privacy Policy</a><a href="#terms">Terms of Use</a><button id="ckset">Cookie settings</button></div>
+<div><h3>Contact</h3><p style="margin:6px 0"><span class="tba">Phone, email and social links to be added</span></p><a href="#contact">Contact form</a></div><div class="end">© 2026 Clinicology. All rights reserved.</div></div></footer>
+<aside id="ck" aria-label="Cookie notice" hidden><p>We’d like to use analytics cookies to see how this website is used. <a href="#privacy">Privacy Policy</a></p><div><button class="btn ol" data-c="no">Decline</button><button class="btn ol" data-c="yes">Accept</button></div></aside>
+
+<script>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],ic=n=>`<svg class="i" aria-hidden="true"><use href="#${n}"/></svg>`,li=a=>a.map(x=>`<li>${x}</li>`).join('');
+const S=[
+{id:'audit',n:'Practice Performance Audit Services',r:1,i:'clip',d:'A comprehensive, data-informed review of your clinic’s operations to identify opportunities, address inefficiencies and create a clear, prioritized action plan.',
+l:['Operational and workflow assessment','Scheduling and patient flow analysis','Billing and revenue review','Staffing and role evaluation','Process, policy and SOP gap analysis','Actionable recommendations'],
+b:['See where time and revenue are being lost','Know which changes to make first','Give your team one plan to work from'],f:'Clinics that want a clear, outside view before deciding what to change.',p:'An audit is a sensible first step. It shows what is holding your clinic back and which changes matter most.'},
+{id:'foundational',n:'Practice Management – Foundational',r:2,i:'layers',d:'Ongoing operational support to help your clinic run more efficiently, with a focus on structure, systems and consistent performance.',
+l:['Remote practice management support','Workflow and process optimization','Administrative and team guidance','Billing and operational oversight','SOP development and implementation','Regular performance check-ins'],
+b:['Consistent processes your whole team can follow','Someone to turn to when operational questions come up','Regular check-ins that keep improvements on track'],f:'Clinics with a team in place that need stronger systems and steady guidance.',p:'Foundational support gives your team structure, documented processes and regular check-ins, delivered remotely.'},
+{id:'intensive',n:'Practice Management – Intensive',r:3,i:'team',d:'A hands-on, partnership approach with deeper, ongoing support and greater on-site involvement to drive performance, stability and growth.',
+l:['Comprehensive practice management','On-site and in-person support (as needed)','Team leadership and performance support','Full billing and revenue cycle management','Project implementation and change management','Ongoing strategic planning and growth support'],
+b:['Less management work for owners and physicians','Hands-on leadership through periods of change','Planning for growth alongside daily operations'],f:'Clinics that are growing, changing or stretched, and want a partner closely involved.',p:'Intensive support puts us alongside your team, on site as needed, to manage operations and carry changes through.'}];
+const P=[['Assess','lens','Understand your clinic’s operations, challenges and goals.','We start by listening, then look at how the clinic runs day to day.',['Conversations with owners and key team members','Review of workflows, scheduling and patient flow','Review of billing, staffing and policies']],
+['Plan','target','Identify opportunities and develop a practical, customized strategy.','You get a plan that sets out what to change and in what order.',['Opportunities ranked by priority','Recommendations suited to your team and goals','Agreement on scope before work begins']],
+['Implement','gear','Support meaningful changes and process improvements.','We help your team put the plan in place without losing sight of patients.',['Updated workflows and SOPs','Guidance for staff as roles and processes change','Project and change management where needed']],
+['Optimize','bars','Monitor, refine and help your clinic achieve long-term success.','Improvements need upkeep. We keep reviewing and adjusting.',['Regular performance check-ins','Refinements based on what is working','Planning for what comes next']]];
+const C=[['Best for',...S.map(s=>s.f)],['Type of support','A review with a prioritized action plan','Ongoing, delivered remotely','Ongoing, with on-site and in-person support as needed'],['Operations','Operational and workflow assessment','Workflow and process optimization','Comprehensive practice management'],['Billing','Billing and revenue review','Billing and operational oversight','Full billing and revenue cycle management'],['Team','Staffing and role evaluation','Administrative and team guidance','Team leadership and performance support'],['Policies and change','Process, policy and SOP gap analysis','SOP development and implementation','Project implementation and change management'],['What follows','Actionable recommendations','Regular performance check-ins','Ongoing strategic planning and growth support']];
+const inq=(s,c='')=>`<a class="btn ${c}" href="#contact" data-r="${s.r}">Inquire Now</a>`;
+$('#cards').innerHTML=S.map((s,k)=>`<article class="${k==2?'top':''}"><div class="ic">${ic(s.i)}</div>${k==2?'<span class="tag">Most comprehensive</span>':''}<h3>${s.n}</h3><p>${s.d}</p><ul class="ck">${li(s.l)}</ul><div class="go">${inq(s,k==2?'lt':'')}<a href="#${s.id}">See details</a></div></article>`).join('');
+$('#dets').innerHTML=S.map((s,k)=>`<section class="band ${['','cream','dk'][k]}" id="${s.id}"><div class="w det"><div><div class="ic">${ic(s.i)}</div><h2>${s.n}</h2><p>${s.d}</p>${inq(s,k==2?'lt':'')}</div><div><h3>What’s included</h3><ul class="ck">${li(s.l)}</ul><h3>How it helps</h3><ul class="ck">${li(s.b)}</ul><h3>Best for</h3><p>${s.f}</p></div></div></section>`).join('');
+$('#cmp').innerHTML=C.map(r=>`<tr><th scope="row">${r[0]}</th>${r.slice(1).map((x,k)=>`<td data-l="${['Audit','Foundational','Intensive'][k]}">${x}</td>`).join('')}</tr>`).join('');
+$('#steps').innerHTML=P.map(p=>`<li>${ic(p[1])}<h3>${p[0]}</h3><p>${p[2]}</p></li>`).join('');
+$('#ap').innerHTML=P.map(p=>`<li>${ic(p[1])}<div><h2>${p[0]}</h2><p>${p[2]}</p></div><div><p>${p[3]}</p><ul class="ck">${li(p[4])}</ul></div></li>`).join('');
+$('#tm').innerHTML=[1,2,3].map(()=>`<div><div class="f">${ic('lotus')}</div><h3><span class="tba">Team member</span></h3><p>Photo, name and role to be added</p></div>`).join('');
+const pick=()=>{const s=S[+$('#opts :checked').value];$('#res').innerHTML=`<p>A good place to start</p><h3>${s.n}</h3><p>${s.p}</p><p style="margin-top:24px"><a class="btn" href="#contact" data-r="${s.r}">Inquire Now</a></p><a href="#${s.id}">See what’s included</a>`};
+$('#opts').addEventListener('change',pick);pick();
+const T={home:'Clinicology',about:'About Clinicology',services:'Clinicology services',compare:'Compare Clinicology services',approach:'Clinicology’s approach',contact:'Contact Clinicology',privacy:'Clinicology Privacy Policy',terms:'Clinicology Terms of Use','thank-you':'Thank you from Clinicology'};
+const menu=o=>{$('#nav').classList.toggle('open',o);$('#burger').setAttribute('aria-expanded',o)},drop=o=>{$('#sub').classList.toggle('open',o);$('#dd').setAttribute('aria-expanded',o)};
+const route=first=>{const h=location.hash.slice(1),sv=S.some(s=>s.id==h),p=sv?'services':T[h]?h:'home';
+$$('[data-page]').forEach(e=>e.hidden=e.dataset.page!=p);document.title=T[p];$('#cta').hidden=['contact','thank-you','privacy','terms'].includes(p);
+$$('nav [aria-current]').forEach(e=>e.removeAttribute('aria-current'));(['services','compare'].includes(p)?$('#dd'):$(`nav a[href="#${p}"]:not(.btn)`))?.setAttribute('aria-current','page');
+menu(false);drop(false);if(sv)document.getElementById(h).scrollIntoView();else if(!first||h)scrollTo(0,0);if(first!==true)$('#main').focus({preventScroll:true})};
+addEventListener('hashchange',()=>route());
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a){if(a.dataset.r)$('#reason').selectedIndex=+a.dataset.r;if(a.id=='skip'){e.preventDefault();$('#main').focus();return}if(a.hash==location.hash){e.preventDefault();route()}}if(!e.target.closest('#sub'))drop(false)});
+$('#burger').onclick=()=>menu(!$('#nav').classList.contains('open'));$('#dd').onclick=()=>drop(!$('#sub').classList.contains('open'));
+addEventListener('keydown',e=>{if(e.key=='Escape'){if($('#sub').classList.contains('open')){drop(false);$('#dd').focus()}else menu(false)}});
+const F=[['full-name','e1',v=>v.trim()?'':'Enter your full name.'],['email','e2',v=>/^\S+@\S+\.\S+$/.test(v.trim())?'':'Enter an email address, like name@clinic.ca.'],['reason','e3',v=>v?'':'Choose a reason for contact.'],['message','e4',v=>v.trim()?'':'Tell us briefly how we can help.']];
+const chk=([i,e,t])=>{const el=document.getElementById(i),m=t(el.value);document.getElementById(e).textContent=m;el.setAttribute('aria-invalid',!!m);return m?el:null};
+F.forEach(f=>document.getElementById(f[0]).addEventListener('input',()=>document.getElementById(f[1]).textContent&&chk(f)));
+/* At launch: send the form to the clinic's inbox here, and go to thank-you only once it succeeds. */
+$('#form').addEventListener('submit',e=>{e.preventDefault();const bad=F.map(chk).filter(Boolean);if(bad.length)return bad[0].focus();e.target.reset();location.hash='thank-you'});
+/* At launch: load Google Analytics only when the saved choice is "yes". */
+let c=null;try{c=localStorage.getItem('clinicology-cookies')}catch{}$('#ck').hidden=!!c;
+$('#ck').addEventListener('click',e=>{const v=e.target.dataset.c;if(v){try{localStorage.setItem('clinicology-cookies',v)}catch{}$('#ck').hidden=true}});$('#ckset').onclick=()=>$('#ck').hidden=false;
+route(true);
+}</script>
+</body></html>
